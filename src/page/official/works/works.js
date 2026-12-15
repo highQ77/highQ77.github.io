@@ -240,6 +240,15 @@ export function works() {
     function getChillData() {
         return [
             {
+                title: 'OpenCV.js examples 🔥',
+                desc: 'OpenCV.js 範例，包含基礎影像處理、移動偵測與物體追蹤、手勢與肢體動作辨識、體感半身/全身',
+                commments: '2026/12/15',
+                buttonlinks: {
+                    'demo': 'https://highq77.github.io/opencvjs-examples/',
+                    'github': 'https://github.com/highQ77/opencvjs-examples',
+                }
+            },
+            {
                 title: 'Claude HERO Engine 🔥',
                 desc: 'HERO 遊戲引擎 = Threejs 繪圖引擎 x Claude 引擎實作 x William77 組織與規劃。適合開發網頁遊戲、網頁3d應用程式',
                 commments: '2026/11/18',
