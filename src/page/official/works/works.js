@@ -442,30 +442,6 @@ export function works() {
             //         'demo': 'https://highq77.github.io/cv/',
             //     }
             // },
-            {
-                title: 'Animation Tool',
-                desc: '嘗試以 chill.js 設計一款動畫編輯軟體的介面 ( layout only )',
-                commments: '2025/08/22',
-                buttonlinks: {
-                    'demo': 'anitool',
-                }
-            },
-            {
-                title: 'Pro Beat',
-                desc: '嘗試以 chill.js 設計一款節奏 DJ 遊戲',
-                commments: '2025/09/06',
-                buttonlinks: {
-                    'demo': 'probeat_home',
-                }
-            },
-            {
-                title: 'Gen Artist',
-                desc: '嘗試以 chill.js 設計一款生成式藝術軟體',
-                commments: '2025/09/06',
-                buttonlinks: {
-                    'demo': 'genart',
-                }
-            },
         ]
     }
 
