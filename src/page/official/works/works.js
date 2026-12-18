@@ -240,6 +240,15 @@ export function works() {
     function getChillData() {
         return [
             {
+                title: 'Claude PeerJS Mini Room 🔥',
+                desc: '一個用 Claude 設計的多人連線聊天室，使用 PeerJS 與 WebRTC 技術（使用人數 4 ~ 6 人）',
+                commments: '2026/12/18',
+                buttonlinks: {
+                    'demo': 'https://highq77.github.io/claude-0018-mini-room/',
+                    'github': 'https://github.com/highQ77/claude-0018-mini-room',
+                }
+            },
+            {
                 title: 'OpenCV.js examples 🔥',
                 desc: 'OpenCV.js 範例，包含基礎影像處理、移動偵測與物體追蹤、手勢與肢體動作辨識、體感半身/全身',
                 commments: '2026/12/15',
