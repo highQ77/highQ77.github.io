@@ -240,6 +240,15 @@ export function works() {
     function getChillData() {
         return [
             {
+                title: 'Claude IndexedDB SQL Admin 🔥',
+                desc: '一個用 Claude 設計的 SQL 資料庫管理工具，可以用 SQL 撈取資料，並且可以用圖形化介面管理資料庫',
+                commments: '2026/12/22',
+                buttonlinks: {
+                    'demo': 'https://highq77.github.io/claude-0019-idb-sql-manager/',
+                    'github': 'https://github.com/highQ77/claude-0019-idb-sql-manager',
+                }
+            },
+            {
                 title: 'Claude PeerJS Mini Room 🔥',
                 desc: '一個用 Claude 設計的多人連線聊天室，使用 PeerJS 與 WebRTC 技術（使用人數 4 ~ 6 人）',
                 commments: '2026/12/18',
