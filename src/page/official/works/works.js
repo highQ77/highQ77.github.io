@@ -240,7 +240,7 @@ export function works() {
     function getChillData() {
         return [
             {
-                title: 'Claude CLI Desktop Mini OS',
+                title: 'Claude CLI Desktop Mini OS - RunOS',
                 desc: '一個用 bun 設計的 CLI Desktop Mini OS，推薦在 linux 或 macOS 上使用，支援多個 CLI 指令與 CLI 應用程式',
                 commments: '2026/12/23',
                 buttonlinks: {
