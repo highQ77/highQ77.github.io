@@ -240,7 +240,15 @@ export function works() {
     function getChillData() {
         return [
             {
-                title: 'Claude IndexedDB SQL Admin 🔥',
+                title: 'Claude CLI Desktop Mini OS',
+                desc: '一個用 bun 設計的 CLI Desktop Mini OS，推薦在 linux 或 macOS 上使用，支援多個 CLI 指令與 CLI 應用程式',
+                commments: '2026/12/23',
+                buttonlinks: {
+                    'github': 'https://github.com/highQ77/claude-0020-runos',
+                }
+            },
+            {
+                title: 'Claude IndexedDB SQL Admin ',
                 desc: '一個用 Claude 設計的 SQL 資料庫管理工具，可以用 SQL 撈取資料，並且可以用圖形化介面管理資料庫',
                 commments: '2026/12/22',
                 buttonlinks: {
@@ -249,7 +257,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude PeerJS Mini Room 🔥',
+                title: 'Claude PeerJS Mini Room ',
                 desc: '一個用 Claude 設計的多人連線聊天室，使用 PeerJS 與 WebRTC 技術（使用人數 4 ~ 6 人）',
                 commments: '2026/12/18',
                 buttonlinks: {
@@ -258,7 +266,7 @@ export function works() {
                 }
             },
             {
-                title: 'OpenCV.js examples 🔥',
+                title: 'OpenCV.js examples ',
                 desc: 'OpenCV.js 範例，包含基礎影像處理、移動偵測與物體追蹤、手勢與肢體動作辨識、體感半身/全身',
                 commments: '2026/12/15',
                 buttonlinks: {
@@ -267,7 +275,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude HERO Engine 🔥',
+                title: 'Claude HERO Engine ',
                 desc: 'HERO 遊戲引擎 = Threejs 繪圖引擎 x Claude 引擎實作 x William77 組織與規劃。適合開發網頁遊戲、網頁3d應用程式',
                 commments: '2026/11/18',
                 buttonlinks: {
@@ -276,7 +284,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude Image Upscaler 🔥',
+                title: 'Claude Image Upscaler ',
                 desc: '一個用 Claude 設計的圖片放大品質提升的軟體',
                 commments: '2026/11/09',
                 buttonlinks: {
@@ -285,7 +293,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude 墨韻 🔥',
+                title: 'Claude 墨韻 ',
                 desc: '一個用 Claude 設計的書法水墨編輯器',
                 commments: '2026/11/09',
                 buttonlinks: {
@@ -294,7 +302,7 @@ export function works() {
                 }
             },
             {
-                title: 'Three.js r170 繁中說明文件 🔥',
+                title: 'Three.js r170 繁中說明文件 ',
                 desc: '一個用 Claude 生成的 Three.js 繁中說明文件',
                 commments: '2026/11/07',
                 buttonlinks: {
@@ -302,7 +310,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude STG Level Editor 🔥',
+                title: 'Claude STG Level Editor ',
                 desc: '一個用 Claude 設計的 shooting game level editor',
                 commments: '2026/11/07',
                 buttonlinks: {
@@ -311,7 +319,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude Accessibility Tools Pro 🔥',
+                title: 'Claude Accessibility Tools Pro ',
                 desc: '一個用 Claude 設計的超強網頁無障礙輔助設計工具',
                 commments: '2026/11/06',
                 buttonlinks: {
@@ -320,7 +328,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude Web Terminal 🔥',
+                title: 'Claude Web Terminal ',
                 desc: '一個用 Claude 輔助設計的 Web 終端機',
                 commments: '2026/11/05',
                 buttonlinks: {
@@ -329,7 +337,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude MyDashboard 🔥',
+                title: 'Claude MyDashboard ',
                 desc: '一個用 Claude 輔助設計的個人儀表板',
                 commments: '2026/11/05',
                 buttonlinks: {
@@ -338,7 +346,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude Motion Master 🔥',
+                title: 'Claude Motion Master ',
                 desc: '一個用 Claude 輔助設計的動畫編輯器',
                 commments: '2026/11/05',
                 buttonlinks: {
@@ -347,7 +355,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude NovaEditor 🔥',
+                title: 'Claude NovaEditor ',
                 desc: '一個用 Claude 輔助設計的生成藝術濾鏡編輯器',
                 commments: '2026/11/04',
                 buttonlinks: {
@@ -355,7 +363,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude webgl2d.js 🔥',
+                title: 'Claude webgl2d.js ',
                 desc: '一個用 Claude 設計的擁有 canvas2d API 的 webgl 版本 API - webgl2d.js',
                 commments: '2026/11/03',
                 buttonlinks: {
@@ -364,7 +372,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude Juicy.js 🔥',
+                title: 'Claude Juicy.js ',
                 desc: '一個用 Claude 設計的全新 鏈式 + VDOM + MVVM API - Juicy.js',
                 commments: '2026/11/03',
                 buttonlinks: {
@@ -373,7 +381,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude TUI-ThreeJS UI Editor 🔥',
+                title: 'Claude TUI-ThreeJS UI Editor ',
                 desc: '一個用 Claude 設計的 ThreeJS UI 編輯器（半成品）',
                 commments: '2026/11/02',
                 buttonlinks: {
@@ -381,7 +389,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude PowerMIDI workstation 🔥',
+                title: 'Claude PowerMIDI workstation ',
                 desc: '一個用 Claude 設計的 MIDI 工作站',
                 commments: '2026/11/02',
                 buttonlinks: {
@@ -389,7 +397,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude 黎明原野 Dawnfield 🔥',
+                title: 'Claude 黎明原野 Dawnfield ',
                 desc: '一個用 Claude 設計的遊戲場景',
                 commments: '2026/11/02',
                 buttonlinks: {
@@ -397,7 +405,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude PageWeaver 🔥',
+                title: 'Claude PageWeaver ',
                 desc: '一個用 Claude 設計的 網頁編輯器，支援多個網頁元素的組合與即時預覽',
                 commments: '2026/11/02',
                 buttonlinks: {
@@ -405,7 +413,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude Shader Composer 🔥',
+                title: 'Claude Shader Composer ',
                 desc: '一個用 Claude 設計的 shader composer，支援多個 shader 效果的組合與即時預覽',
                 commments: '2026/11/01',
                 buttonlinks: {
@@ -413,7 +421,7 @@ export function works() {
                 }
             },
             {
-                title: 'Claude 初探 - audio-visual-spa 🔥',
+                title: 'Claude 初探 - audio-visual-spa ',
                 desc: '一個用 Claude 設計的音視覺 spa',
                 commments: '2026/10/31',
                 buttonlinks: {
@@ -421,7 +429,7 @@ export function works() {
                 }
             },
             {
-                title: '威廉的創意點子 🔥',
+                title: '威廉的創意點子 ',
                 desc: '一些有趣的創意提案',
                 commments: '2026/10/28',
                 buttonlinks: {
@@ -429,7 +437,7 @@ export function works() {
                 }
             },
             {
-                title: '威廉密碼 🔥',
+                title: '威廉密碼 ',
                 desc: '自製的英文轉數字編碼',
                 commments: '2026/10/30',
                 buttonlinks: {
@@ -437,7 +445,7 @@ export function works() {
                 }
             },
             {
-                title: '生成藝術作品 🔥',
+                title: '生成藝術作品 ',
                 desc: '透過程式碼進行平面藝術創作',
                 commments: '2026/10/23',
                 buttonlinks: {
@@ -445,7 +453,7 @@ export function works() {
                 }
             },
             {
-                title: '威廉的諧音玩法整理 🔥',
+                title: '威廉的諧音玩法整理 ',
                 desc: '流行的諧音玩法整理',
                 commments: '2026/10/30',
                 buttonlinks: {
@@ -453,7 +461,7 @@ export function works() {
                 }
             },
             // {
-            //     title: 'CV 🔥',
+            //     title: 'CV ',
             //     desc: '2027 最新 CV',
             //     commments: '2027/07/10',
             //     buttonlinks: {
@@ -490,7 +498,7 @@ export function works() {
                 }
             },
             {
-                title: 'HTMLWeaver 🔥',
+                title: 'HTMLWeaver ',
                 desc: '動態 HTML 生成器',
                 commments: '2025/10/26',
                 buttonlinks: {
@@ -499,7 +507,7 @@ export function works() {
                 }
             },
             {
-                title: 'MyMD 🔥',
+                title: 'MyMD ',
                 desc: 'md 檔 editor 與 viewer',
                 commments: '2025/10/12',
                 buttonlinks: {
@@ -507,7 +515,7 @@ export function works() {
                 }
             },
             {
-                title: 'CutKit 🔥',
+                title: 'CutKit ',
                 desc: '切版輔助工具 for 切版師',
                 commments: '2025/09/29',
                 buttonlinks: {
@@ -516,7 +524,7 @@ export function works() {
                 }
             },
             {
-                title: 'Image Packker 🔥',
+                title: 'Image Packker ',
                 desc: '圖集資源生成 for 網站與遊戲',
                 commments: '2025/09/27',
                 buttonlinks: {
@@ -525,7 +533,7 @@ export function works() {
                 }
             },
             {
-                title: 'UIUX Checker 🔥',
+                title: 'UIUX Checker ',
                 desc: '建立 UI/UX 與前後端工程師溝通橋樑',
                 commments: '2025/09/20',
                 buttonlinks: {
@@ -534,7 +542,7 @@ export function works() {
                 }
             },
             {
-                title: 'Chill.js 🔥',
+                title: 'Chill.js ',
                 desc: '超簡單 MVVM+JSDOM SPA 前端框架',
                 commments: '2025/08/01',
                 buttonlinks: {
