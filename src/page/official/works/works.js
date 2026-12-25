@@ -240,6 +240,15 @@ export function works() {
     function getChillData() {
         return [
             {
+                title: 'Claude Paper Office',
+                desc: '一個用 Claude 設計的實用文件編輯軟體集合',
+                commments: '2026/12/25',
+                buttonlinks: {
+                    'demo': 'https://highq77.github.io/claude-0021-paper/',
+                    'github': 'https://github.com/highQ77/claude-0021-paper',
+                }
+            },
+            {
                 title: 'Claude CLI Desktop Mini OS - RunOS',
                 desc: '一個用 bun 設計的 CLI Desktop Mini OS，推薦在 linux 或 macOS 上使用，支援多個 CLI 指令與 CLI 應用程式',
                 commments: '2026/12/23',
