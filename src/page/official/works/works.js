@@ -240,6 +240,15 @@ export function works() {
     function getChillData() {
         return [
             {
+                title: 'Claude p5.py IDE 網頁版',
+                desc: '一個用 Claude 設計的 p5.py 線上 python 開發環境，支援即時編輯與即時預覽',
+                commments: '2026/12/26',
+                buttonlinks: {
+                    'demo': 'https://highq77.github.io/claude-0022-p5.py/',
+                    'github': 'https://github.com/highQ77/claude-0022-p5.py',
+                }
+            },
+            {
                 title: 'Claude Paper Office',
                 desc: '一個用 Claude 設計的實用文件編輯軟體集合',
                 commments: '2026/12/25',
