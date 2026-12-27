@@ -240,6 +240,15 @@ export function works() {
     function getChillData() {
         return [
             {
+                title: 'Claude WowFocus',
+                desc: '一個用 Claude 設計的景深對焦模擬軟體，讓任何圖片重新對焦',
+                commments: '2026/12/27',
+                buttonlinks: {
+                    'demo': 'https://highq77.github.io/claude-0023-wowfocus/',
+                    'github': 'https://github.com/highQ77/claude-0023-wowfocus',
+                }
+            },
+            {
                 title: 'Claude p5.py IDE 網頁版',
                 desc: '一個用 Claude 設計的 p5.py 線上 python 開發環境，支援即時編輯與即時預覽',
                 commments: '2026/12/26',
