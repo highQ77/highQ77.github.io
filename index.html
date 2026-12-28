@@ -1,13 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="is-splashing">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>William77 x Works</title>
+    <!-- splash 樣式內嵌於此，JS 載入前即可顯示；進度與退場由 src/page/official/splash.js 控制 -->
+    <style>
+        body { margin: 0; background: #1c2119; }
+        #splash {
+            --p: 0;
+            position: fixed; inset: 0; z-index: 9999;
+            display: grid; place-items: center;
+            background:
+                radial-gradient(900px 500px at 85% -10%, rgba(187, 253, 111, .2), transparent 60%),
+                radial-gradient(700px 500px at -10% 60%, rgba(90, 140, 255, .14), transparent 60%),
+                #1c2119;
+            color: #B4BCB0;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            transition: transform .8s cubic-bezier(.76, 0, .24, 1);
+            /* 保險：JS 載入失敗時，15 秒後自動隱藏 */
+            animation: splash-bail .4s 15s forwards;
+        }
+        #splash.is-done { transform: translateY(-100%); }
+        /* 字標由左至右填滿，代表載入進度 */
+        .splash-mark {
+            padding: .1em 0; white-space: nowrap;
+            font-size: clamp(30px, 8vw, 104px); font-weight: 700; line-height: 1.1; letter-spacing: -.035em;
+            background: linear-gradient(90deg, #bbfd6f calc(var(--p) * 100%), rgba(255, 255, 255, .14) calc(var(--p) * 100%));
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+        }
+        .splash-foot {
+            position: absolute; left: 32px; right: 32px; bottom: 28px;
+            display: flex; justify-content: space-between;
+            font-size: 13px; font-variant-numeric: tabular-nums;
+        }
+        .splash-bar {
+            position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
+            background: linear-gradient(90deg, #bbfd6f, #6fe3fd);
+            transform: scaleX(var(--p)); transform-origin: left;
+        }
+        /* splash 結束後才播放卡片進場動畫 */
+        .is-splashing .w77-card { animation-play-state: paused; }
+        @keyframes splash-bail { to { opacity: 0; visibility: hidden; } }
+        @media (max-width: 768px) { .splash-foot { left: 16px; right: 16px; bottom: 20px; } }
+        @media (prefers-reduced-motion: reduce) {
+            #splash { transition: opacity .3s; }
+            #splash.is-done { transform: none; opacity: 0; }
+        }
+    </style>
 </head>
 
 <body>
+    <div id="splash" role="status" aria-label="載入中">
+        <div class="splash-mark" aria-hidden="true">William77 x Works</div>
+        <div class="splash-foot" aria-hidden="true"><span>載入作品中</span><span id="splash-num">0%</span></div>
+        <div class="splash-bar"></div>
+    </div>
     <script type="module" src="./index.js"></script>
 </body>
 
