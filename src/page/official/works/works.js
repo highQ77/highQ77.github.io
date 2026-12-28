@@ -240,6 +240,15 @@ export function works() {
     function getChillData() {
         return [
             {
+                title: 'Claude Extreme OS',
+                desc: '一個用 Claude 設計的網頁桌面環境',
+                commments: '2026/12/28',
+                buttonlinks: {
+                    'demo': 'https://highq77.github.io/extreme-os/',
+                    'github': 'https://github.com/highQ77/extreme-os',
+                }
+            },
+            {
                 title: 'Claude WowFocus',
                 desc: '一個用 Claude 設計的景深對焦模擬軟體，讓任何圖片重新對焦',
                 commments: '2026/12/27',
