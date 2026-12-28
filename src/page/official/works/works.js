@@ -82,7 +82,7 @@ export function works() {
                         .on('click', _ => window.open('https://www.threads.net/@william77.fun', '_blank')),
                 ]),
             ]),
-            node.div().setClass('w77-gallery').setChildren(shots.map(n => imgItem('official/works/' + n + '.png'))),
+            node.div().setClass('w77-gallery').setChildren(shots.map(n => imgItem('official/works/' + n + '.webp'))),
             sectionHead('新進行的專案', 'Latest', chillData.length),
             node.vm_list('', vmItemView, vmItemChillDatas).setClass('w77-grid'),
             sectionHead('過往作品', 'Archive', pastData.length),
