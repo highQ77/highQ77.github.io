@@ -240,6 +240,15 @@ export function works() {
     function getChillData() {
         return [
             {
+                title: 'Claude MASCOT',
+                desc: '把資料作成唯讀圖片',
+                commments: '2025/12/29',
+                buttonlinks: {
+                    'github': 'https://github.com/highQ77/claude-0024-mascot/',
+                    'demo': 'https://highq77.github.io/claude-0024-mascot/',
+                }
+            },
+            {
                 title: 'Claude Extreme OS',
                 desc: '一個用 Claude 設計的網頁桌面環境',
                 commments: '2026/12/28',
@@ -602,15 +611,6 @@ export function works() {
                 buttonlinks: {
                     'github': 'https://github.com/highQ77/william77-paintings/',
                     'demo': 'https://highq77.github.io/william77-paintings/',
-                }
-            },
-            {
-                title: 'MASCOT',
-                desc: '唯讀字串載體',
-                commments: '2025/07/20',
-                buttonlinks: {
-                    'github': 'https://github.com/highQ77/mascot/',
-                    'demo': 'https://highq77.github.io/mascot/',
                 }
             },
             {
