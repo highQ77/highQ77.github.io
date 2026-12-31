@@ -240,6 +240,15 @@ export function works() {
     function getChillData() {
         return [
             {
+                title: 'Claude 微光氣象',
+                desc: '氣象資訊整合平台，提供即時天氣、氣象預報、氣象圖表',
+                commments: '2025/12/31',
+                buttonlinks: {
+                    'github': 'https://github.com/highQ77/claude-0025-aether',
+                    'demo': 'https://claude-0025-aether.onrender.com/map',
+                }
+            },
+            {
                 title: 'Claude MASCOT',
                 desc: '把資料作成唯讀圖片',
                 commments: '2025/12/29',
