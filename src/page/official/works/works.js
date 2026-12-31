@@ -240,6 +240,15 @@ export function works() {
     function getChillData() {
         return [
             {
+                title: 'Claude MailLED',
+                desc: 'Mail 信件的跑馬燈',
+                commments: '2025/12/31',
+                buttonlinks: {
+                    'github': 'https://github.com/highQ77/claude-0026-mail-led',
+                    'demo': 'https://highq77.github.io/claude-0026-mail-led/',
+                }
+            },
+            {
                 title: 'Claude 微光氣象',
                 desc: '氣象資訊整合平台，提供即時天氣、氣象預報、氣象圖表',
                 commments: '2025/12/31',
