@@ -240,6 +240,15 @@ export function works() {
     function getChillData() {
         return [
             {
+                title: 'Claude Emitone',
+                desc: '一個用 Claude 設計的循環音樂編輯器',
+                commments: '2027/01/01',
+                buttonlinks: {
+                    'github': 'https://github.com/highQ77/claude-0028-emitone',
+                    'demo': 'https://highq77.github.io/claude-0028-emitone/',
+                }
+            },
+            {
                 title: 'Claude Clever King',
                 desc: '3d 五子棋遊戲，支援 AI 對戰與雙人對戰',
                 commments: '2027/01/01',
