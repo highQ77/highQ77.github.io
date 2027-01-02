@@ -272,7 +272,7 @@ export function works() {
                 commments: '2026/12/31',
                 buttonlinks: {
                     'github': 'https://github.com/highQ77/claude-0025-aether',
-                    'demo': 'https://claude-0025-aether.onrender.com/map',
+                    'demo': 'https://claude-0025-aether.onrender.com/',
                 }
             },
             {
